@@ -64,5 +64,148 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Bolt Financial Software is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
-- https://boltapp.com
+Bolt Financial Software provides a modern payments platform that enables merchants to accept payments, manage checkout experiences, and protect against fraud. The company offers a suite of APIs for checkout, payments, subscriptions, fraud detection, and digital‑goods handling, supporting web, mobile, and in‑app integrations. Bolt emphasizes one‑click checkout, modular SDKs, and a developer‑friendly portal with extensive documentation, sandbox environments, and support resources. It serves enterprises, startups, and high‑risk merchants worldwide, aiming to simplify payment flows while delivering security and compliance.
+
+**Areas:** Company · Payments · Checkout · FraudProtection · APIs
+
+## Bolt Financial Software on APIs.io
+
+Everything profiled for Bolt Financial Software is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/bolt-financial-software/](https://apis.io/providers/bolt-financial-software/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [Bolt Financial Software Account API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-account-api/) — Use the Account endpoint to view and manage customer accounts. Perform actions such as creating an account, updating an address, or adding a payment method.…
+- [Bolt Financial Software Configuration API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-configuration-api/) — Use this resource to retrieve and set Merchant Callback URLs. Bolt uses these URLs to exchange information with your commerce server. See our related guide…
+- [Bolt Financial Software OAuth API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-oauth-api/) — Use this endpoint to retrieve an OAuth token. Use the token to allow your ecommerce server to make calls to the Account endpoint and create a one-click…
+- [Bolt Financial Software Orders API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-orders-api/) — Use the Orders API to interact with the customer's cart throughout the checkout process. Pre-checkout, perform actions such as validating inventory,…
+- [Bolt Financial Software Statements API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-statements-api/) — [Statements](/merchants/references/financials/statements/) are available in the Merchant Dashboard for merchants who use Bolt Payments as their processor.…
+- [Bolt Financial Software Testing API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-testing-api/) — The testing endpoint allows you to test various functionality within Bolt. Create a test credit card to process a test payment in your store. You can also…
+- [Bolt Financial Software Transactions API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-transactions-api/) — Use the Transactions endpoint to authorize payments when the shopper checks out and handle post authorization actions such as captures and refunds. You can…
+- [Bolt Financial Software Webhooks API](https://apis.io/apis/bolt-financial-software/bolt-financial-software-webhooks-api/) — Set up webhooks to notify your backend of events within Bolt. These webhooks can communicate with your OMS or other systems to keep them up to date with…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Bolt Financial Software Webhooks](https://apis.io/asyncapis/bolt-financial-software/bolt-financial-software-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Bolt Financial Software Agentic Access](https://apis.io/agentic-access/bolt-financial-software/bolt-financial-software-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [credit_card_account](https://apis.io/schemas/bolt-financial-software/bolt-financial-software-credit-card-account/)
+- [merchant_credit_card_authorization](https://apis.io/schemas/bolt-financial-software/bolt-financial-software-merchant-credit-card-authorization/)
+- [merchant_credit_card_authorization_recharge](https://apis.io/schemas/bolt-financial-software/bolt-financial-software-merchant-credit-card-authorization-recharge/)
+- [order_create](https://apis.io/schemas/bolt-financial-software/bolt-financial-software-order-create/)
+- [transaction_details_view](https://apis.io/schemas/bolt-financial-software/bolt-financial-software-transaction-details-view/)
+- [transaction_view](https://apis.io/schemas/bolt-financial-software/bolt-financial-software-transaction-view/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bolt Financial Software Context](https://apis.io/jsonld/bolt-financial-software/bolt-financial-software-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bolt Financial Software API Rules](https://apis.io/rules/bolt-financial-software/bolt-financial-software-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Bolt Financial Software Authentication](https://apis.io/security/bolt-financial-software/bolt-financial-software-authentication/)
+- [Bolt Financial Software Domain Security](https://apis.io/security/bolt-financial-software/bolt-financial-software-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Bolt Financial Software Scopes](https://apis.io/scopes/bolt-financial-software/bolt-financial-software-scopes/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://boltapp.com)
+- [Documentation](https://help.boltapp.com/developers/)
+- [API reference](https://help.boltapp.com/api-bolt/)
+- [Pricing](https://www.boltapp.com/pricing)
+- [Support](https://help.boltapp.com/)
+- [Changelog](https://help.boltapp.com/releases/)
+- [Terms of service](https://www.boltapp.com/terms)
+- [Privacy policy](https://www.boltapp.com/privacy)
+- [GitHub](https://github.com/BoltApp)
+- [Status](https://status.boltapp.com/)
+
+## API Evangelist rating
+
+**Kin Score 57.3** — strong · rubric 0.30.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 68.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 40.5 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 25.5 |
+
+**Agent readiness 54.3** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | documented (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 25.9** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bolt-financial-software/](https://apis.io/providers/bolt-financial-software/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Bolt Financial Software: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/bolt-financial-software/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
